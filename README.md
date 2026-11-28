@@ -209,6 +209,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Hypercore Protocol**](https://github.com/hypercore-protocol/hypercore) - Distributed append-only log
 - [**IPFS**](https://github.com/ipfs/ipfs) - P2P hypermedia protocol
 - [**libp2p**](https://github.com/libp2p/js-libp2p) - Modular P2P networking stack
+- [**NET**](https://github.com/ai-2070/net) - End-to-end encrypted mesh where every device is an equal peer, with no server or coordinator. Nodes discover each other by capability and exchange events, typed RPC and durable logs, including from a browser tab over WebRTC (MIT OR Apache-2.0)
 - [**WebRTC**](https://webrtc.org/) - Direct peer-to-peer communication in browsers
 - [**Hyperswarm**](https://github.com/hyperswarm/hyperswarm) - P2P networking stack
 

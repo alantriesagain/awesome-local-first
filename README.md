@@ -252,6 +252,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### CLI Tools
 
+- [**irs-1099-iris-cli**](https://github.com/hanzili/irs-1099-iris-cli) - Offline, zero-dependency Node.js CLI and library for 2026 1099-NEC/MISC vendor classification, local EIN/SSN/ITIN validation with TTIN masking, and IRS IRIS Pub. 5717 CSV batching so taxpayer data never leaves disk (MIT)
 - [**isomorphic-git**](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript Git implementation
 - [**sql.js**](https://github.com/sql-js/sql.js) - SQLite compiled to JavaScript
 

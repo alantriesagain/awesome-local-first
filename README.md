@@ -100,6 +100,7 @@ Local-first software prioritizes local data storage and processing while enablin
 ### Design & Creative
 
 - [**Pic2Vector**](https://pic2vector.com/) - Free browser-local PNG/JPG/WebP→layered SVG converter. Tracing runs on-device with WebAssembly (vtracer); images never uploaded; no account. (proprietary)
+- [**Backbeat Forge**](https://hannes-software.com/backbeat-forge/) - Offline native desktop drum transcription workbench that separates drum tracks locally into editable 5-line drum sheet music, a 10-piece groove grid, Drumless backing stems, and MusicXML/MIDI/PDF exports with no cloud upload or account. (proprietary, free Community Edition)
 - [**BoardEject**](https://github.com/royalpinto007/boardeject) - Local-first open-source Apple Freeform export and archival tool. Board data and assets remain on the user's Mac, with no account or cloud processing required.
 - [**DESIGN:OS Studio**](https://github.com/jangtrinh/design-os-studio) - Native desktop design editor that opens and saves .fig files on your device with no account or cloud, and a local MCP server so a coding agent can edit the open file. No telemetry. Free, source-available (PolyForm Shield 1.0.0).
 - [**Galta**](https://github.com/aha-labs-hq/galta) - AI canvas in a Chrome or Dia side panel for collecting web references with their sources; canvases, versions and conversations stay on the user's computer and work offline, and an agent (ChatGPT through Codex, or Claude Code) is optional. Open source (AGPL-3.0).

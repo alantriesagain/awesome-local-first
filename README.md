@@ -106,12 +106,12 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**LocalFileKit**](https://www.getlocalfilekit.com/) - Browser-based image, audio/video and PDF tools (compress, resize and convert JPG, PNG, WebP and AVIF; MP4 to MP3, video compression and video to GIF; merge, split and rotate PDFs). Files are processed on the device and never uploaded, and no account is needed. Installable as a PWA, and pages already opened keep working offline. Free, ad-supported (proprietary).
 - [**LocalSR**](https://github.com/HerRei/local-upscale) - Desktop and phone app that upscales and restores photos and videos with AI models running on the device. Files are never uploaded and there is no account; models download once, then it works offline. MIT
 - [**Penpot**](https://github.com/penpot/penpot) - Open-source design and prototyping platform (local-first capable)
+- [**Play Color by Number**](https://playcolorbynumber.com) - Browser-based dual-engine (pixel grid + smooth vector) color-by-number studio with 66 palettes, printable PDF worksheet export, and local photo-to-color-by-number conversion. All processing and save progress stay locally on device with zero uploads, no account, and no ads. Proprietary, free.
 - [**Quick Image Kit**](https://quickimagekit.com/) - Browser-local image compressor, resizer, converter, cropper and favicon generator, with exact-KB presets and exam photo/signature workflows. Files never leave the device and no account is required. (proprietary)
 - [**Stayput**](https://stayput.dev/) - Image, PDF, audio and video tools (convert, compress, trim, remove backgrounds) that run in the browser, so files stay on the device and are not uploaded. Works offline after one visit (AI-model tools need one online run first), with no account and a self-hosted, cookie-free usage counter. Open source (MIT).
 - [**Story Loom**](https://hannes-software.com/story-loom/) - Offline Fountain and Final Draft (.fdx) screenplay editor with bundled local multi-character stereo table reads and formatted PDF export.
 - [**tldraw**](https://github.com/tldraw/tldraw) - Infinite canvas SDK with local-first multiplayer
 - [**ToHD**](https://tohd.video/) - Browser-local AI video upscaler that turns 360p and 480p clips into 720p or 1080p with Real-ESRGAN on the user's own GPU through WebGPU; the video stays on the device and no account is needed. The in-browser engine is open source (MIT), optional cloud processing is paid. (proprietary, free in the browser)
-
 ### Development Tools
 
 - [**Linear**](https://linear.app/) - Issue tracking with exceptional offline support (proprietary)

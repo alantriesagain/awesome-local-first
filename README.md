@@ -47,6 +47,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [Tiny Day](https://github.com/royalpinto007/Tiny-Day) - Offline-first daily planner for Android (React Native/Expo): no accounts, no cloud, no analytics. Plain-language planning, gentle timeline, focus timer, one-tap replanning. MIT.
 - [Helicon](https://apps.apple.com/app/id6811677202?pt=125973633&ct=gh-localfirst) - PDF and EPUB reader for iPad and iPhone with notes pinned beside the line. Books and notes stay on the device and in your own iCloud: no account, no server. Proprietary, free.
 
+- [**Abacvia**](https://abacvia.com/) - Local-first personal finance toolkit: 29 calculators (budgeting, debt payoff, FIRE, LP optimizers, tax-aware portfolio rebalancing), editable XLSX templates, and an IndexedDB expense tracker with CSV/JSON backup. Calculator inputs never leave the browser and everything works offline as a PWA; optional account sync is available for the expense tracker only. (proprietary, free)
 - [**Actual**](https://github.com/actualbudget/actual) - Privacy-focused personal finance management
 - [**AFFiNE**](https://github.com/toeverything/AFFiNE) - Next-gen knowledge base combining planning, sorting, and creating. Open-source Notion alternative
 - [**Anytype**](https://github.com/anyproto/anytype-ts) - Local-first, P2P knowledge management and collaboration tool

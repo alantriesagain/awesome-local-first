@@ -125,6 +125,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Seqora**](https://seqora.dev/) - Desktop client for PostgreSQL, MySQL, MariaDB and SQLite. Connections and query history stay in an encrypted store on your disk, with no account and no cloud sync (proprietary, free plan with paid Pro)
 - [**sqlite-graph-memory**](https://github.com/tonydzi/sqlite-graph-memory) - Agent memory over your own markdown or Obsidian notes, kept in one local SQLite file with wikilinks as the graph; serves Claude Code, Cursor and Codex over MCP. MIT.
 - [**Wayfarer**](https://wayfarer.ashwinsathian.com) - API client that opens in a browser tab. Collections, history and an encrypted secrets vault stay in IndexedDB, it loads offline after one visit, and there is no account or backend (MIT)
+- [**myonlinetools.top**](https://myonlinetools.top/) - Privacy-first static hub of 230+ browser-local open-source web apps and developer utilities (SQLite editor, JWT Auditor, PDF/image tools, spreadsheets, regex/cron) running strictly client-side in CSP sandboxes with zero uploads
 
 ### Communication
 

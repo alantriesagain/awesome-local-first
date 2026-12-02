@@ -98,6 +98,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**OATS**](https://github.com/ariso-ai/oats) - Open-source macOS meeting-notes app with live transcription, speaker labels, AI summaries, and optional fully offline on-device mode
 - [**VeilPress**](https://lukaslabs.top/veilpress) - Browser-local forensic PDF & scanned-document OCR redactor, Auto-PII scanner, and Bates exhibit studio. Files stay in browser RAM using self-hosted WebAssembly (pdf.js, Tesseract.js WASM OCR), works offline as an installable PWA, zero uploads and no account. (freemium, proprietary; free up to 5 pages/PDF)
 - [**Yuzool PDF Tools**](https://www.yuzool.com/pdf-tools/) - Browser PDF tools (fill in and sign, merge, compress) that work on the device, so files are never uploaded and no account is needed. (proprietary)
+- [**DeskCrate**](https://deskcrate.download/) - Suite of 81 private, offline browser and portable desktop tools for PDF editing, OCR, bulk image conversion, metadata wiping, Kanban notes, invoicing, and local BYOK AI brains. Files stay on your device with zero uploads and no account; optional AI features contact only the provider you choose (including local Ollama). (proprietary, freemium)
 
 ### Design & Creative
 

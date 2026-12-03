@@ -199,6 +199,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Gun**](https://github.com/amark/gun) - Decentralized graph database
 - [**OrbitDB**](https://github.com/orbitdb/orbit-db) - P2P database on IPFS
 - [**Fireproof**](https://github.com/fireproof-storage/fireproof) - Embeddable CRDT database with verifiable storage
+- [**MongoLite**](https://github.com/semics-tech/mongolite) - MongoDB driver API on SQLite that runs in Node, the browser (sql.js) and Cloudflare Durable Objects, with optional replication to MongoDB or HTTP (MIT)
 
 ## Sync & Networking
 

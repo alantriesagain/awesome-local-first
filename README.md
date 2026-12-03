@@ -99,6 +99,8 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**OATS**](https://github.com/ariso-ai/oats) - Open-source macOS meeting-notes app with live transcription, speaker labels, AI summaries, and optional fully offline on-device mode
 - [**VeilPress**](https://lukaslabs.top/veilpress) - Browser-local forensic PDF & scanned-document OCR redactor, Auto-PII scanner, and Bates exhibit studio. Files stay in browser RAM using self-hosted WebAssembly (pdf.js, Tesseract.js WASM OCR), works offline as an installable PWA, zero uploads and no account. (freemium, proprietary; free up to 5 pages/PDF)
 - [**Yuzool PDF Tools**](https://www.yuzool.com/pdf-tools/) - Browser PDF tools (fill in and sign, merge, compress) that work on the device, so files are never uploaded and no account is needed. (proprietary)
+- [**Inboxly**](https://actnow.dev/inboxly) - Native macOS email client with unified inbox, fast local search, keyboard-first triage, and local storage (15-day free trial, one-time purchase, beta, proprietary).
+- [**VoxtMini**](https://github.com/hehehai/VoxtMini) - Local-first macOS voice input app using on-device speech and LLM models to transcribe, translate, and rewrite in any app; no cloud or account required ([Website](https://actnow.dev/voxtmini)). Apache-2.0.
 
 ### Design & Creative
 

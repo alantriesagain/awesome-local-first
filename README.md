@@ -101,6 +101,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Yuzool PDF Tools**](https://www.yuzool.com/pdf-tools/) - Browser PDF tools (fill in and sign, merge, compress) that work on the device, so files are never uploaded and no account is needed. (proprietary)
 - [**Inboxly**](https://actnow.dev/inboxly) - Native macOS email client with unified inbox, fast local search, keyboard-first triage, and local storage (15-day free trial, one-time purchase, beta, proprietary).
 - [**VoxtMini**](https://github.com/hehehai/VoxtMini) - Local-first macOS voice input app using on-device speech and LLM models to transcribe, translate, and rewrite in any app; no cloud or account required ([Website](https://actnow.dev/voxtmini)). Apache-2.0.
+- [**Infinity Vaults**](https://www.infinityvaults.com/) - Encrypted vault for iPhone that keeps photos, files, passwords, notes and AI chats on the device. No account or central server required. (proprietary, freemium).
 
 ### Design & Creative
 

@@ -47,11 +47,13 @@ Local-first software prioritizes local data storage and processing while enablin
 - [Tiny Day](https://github.com/royalpinto007/Tiny-Day) - Offline-first daily planner for Android (React Native/Expo): no accounts, no cloud, no analytics. Plain-language planning, gentle timeline, focus timer, one-tap replanning. MIT.
 - [Helicon](https://apps.apple.com/app/id6811677202?pt=125973633&ct=gh-localfirst) - PDF and EPUB reader for iPad and iPhone with notes pinned beside the line. Books and notes stay on the device and in your own iCloud: no account, no server. Proprietary, free.
 
+- [**Abacvia**](https://abacvia.com/) - Local-first personal finance toolkit: 29 calculators (budgeting, debt payoff, FIRE, LP optimizers, tax-aware portfolio rebalancing), editable XLSX templates, and an IndexedDB expense tracker with CSV/JSON backup. Calculator inputs never leave the browser and everything works offline as a PWA; optional account sync is available for the expense tracker only. (proprietary, free)
 - [**Actual**](https://github.com/actualbudget/actual) - Privacy-focused personal finance management
 - [**AFFiNE**](https://github.com/toeverything/AFFiNE) - Next-gen knowledge base combining planning, sorting, and creating. Open-source Notion alternative
 - [**Anytype**](https://github.com/anyproto/anytype-ts) - Local-first, P2P knowledge management and collaboration tool
 - [**Bangle.io**](https://github.com/bangle-io/bangle-io) - Web-native markdown note-taking app with local storage
 - [**BaseHalf**](https://github.com/Pointa-Labs/basehalf) - Opens a folder as a canvas where every file is a card, with AI agents working beside it on the same files. The folder is the only storage: connections are lines of text in Markdown notes, with no account and no server. macOS. Open source (Apache-2.0).
+- [**Bracemark**](https://bracemark.com) - Bookmark manager for the web, iOS, Android and browsers. The library is stored on each device and opens, searches and saves edits offline; an account syncs it between devices with end-to-end encryption. Source on GitHub (AGPL-3.0). (commercial, freemium; free up to 200 links)
 - [**Clippy Vision**](https://github.com/protocorn/clippy-vision) - Local screen-memory assistant that watches your windows, clipboard, and screenshots to answer questions about your own activity history. 100% local, no cloud.
 - [**Cozy**](https://cozyjournal.app/) - Journal for Mac, Windows and iPhone that keeps every entry as a Markdown file with YAML frontmatter on your own disk. No account and no AI; it works offline, and syncing is any folder you already use, such as iCloud Drive or Dropbox (commercial, pay once).
 - [**DeepOwn**](https://deepown.app) - Local-first encrypted data vault for personal and work data, with direct device-to-device sync over a local network across iOS, iPadOS, macOS, Android, Windows, and Linux. No central cloud server or account required. (proprietary, freemium).
@@ -59,19 +61,22 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**EchoTalk**](https://alisolphp.github.io/EchoTalk/) - Privacy-first offline shadowing practice PWA. All recordings stored locally, AI pronunciation feedback.
 - [**Exhibit**](https://chatexhibit.me/) - Mac app that turns iMessage, SMS, WhatsApp, Signal and Telegram conversations into one dated, page-numbered PDF for court. It reads the messages on the Mac with no account and no upload, and works offline after license activation (commercial, pay once).
 - [**FileOnTap**](https://fileontap.com/) - Browser-local image and PDF conversion; supported files stay on-device and no account is required.
+- [**Flow Notes**](https://inchigor.com/flow-notes/) - Notes in a chat with yourself, stored locally on macOS and Android with optional end-to-end encrypted sync. Free and open source (MIT).
 - [**Focus Flow**](https://github.com/w3ziqv/focus-flow) - Local-first Pomodoro timer with procedural ambient soundscapes, session goals, and offline data export. All data stays in localStorage/IndexedDB with zero network requests. PWA with WCAG AAA themes.
 - [**GoalTracker Online**](https://goaltracker.online/?ref=awesome-local-first) - Free goal tracker that keeps goals in your browser's local storage, with JSON backup and no account. (proprietary)
 - [**KeepFirst: Photo Cleaner**](https://keepfirst.app) - Photo and video cleanup app for iOS: you choose what to keep, and the rest moves to an in-app Review Bin until you confirm the deletion. Processing and app state stay on the device, with no account or cloud upload. (proprietary, freemium)
 - [**KeepThread**](https://keepthread.jianlanzhiwei.com) - Browser-local Chrome and Edge extension that syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM chats directly into a local Obsidian Vault or Markdown folder via the File System Access API. Merges continued threads in-place without overwriting handwritten notes, custom YAML, or backlinks, with local IndexedDB search and no cloud backend or account. (proprietary, freemium)
-- [**Knovum**](https://github.com/madebyzan/knovum) - Desktop knowledge workspace where notes, PDFs, recordings and clipped pages sit on one infinite canvas as linked, typed objects, so a quote stays attached to the exact version of the source it came from. The library is a SQLite file plus your own assets on disk with nothing on a server, and transcription, OCR and vector search run on the machine, so it works fully offline. macOS and Windows, built with Tauri 2 and Rust. Open source (MIT).
+- [**Knovum**](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Answers cite the exact page, paragraph or timestamp, and a citation is marked stale when its source is edited. Transcription, OCR and vector search run on the machine after their models are downloaded. macOS and Windows. Open source (MIT).
 - [**Koru**](https://github.com/koruworks/mono) - Native desktop workspace for notes, docs and files that keeps data on your device and needs no account. Windows and macOS, built in Rust. Open source (MPL-2.0).
 - [**Kuku**](https://kuku.mom) - Open-source local-first Markdown workspace with AI-assisted edits, backlinks, graph navigation, and optional encrypted sync
 - [**Lixity**](https://lixity.de/) - Local manuscript workspace for writers and editors; compare chapter rhythm and keep research dossiers beside the draft. Offline, open source (AGPL-3.0).
 - [**Logseq**](https://github.com/logseq/logseq) - Privacy-first, open-source knowledge base with bidirectional linking
+- [**Lydie**](https://github.com/lydiehq/lydie) - Writing app for web and Mac that works on a folder of plain Markdown files, with Notion-style blocks, wiki links and databases. Local mode needs no account and sends nothing anywhere; an optional cloud (closed source, not end-to-end encrypted) adds sync and real-time collaboration. Open source (AGPL-3.0).
 - [**minulo**](https://minulo.app/en/) - iPhone and Android app that hides Instagram Reels and YouTube Shorts while keeping DMs and regular videos. No account; settings and hiding stay on the device, and only anonymous usage stats are sent. Proprietary, freemium (you can hide Reels and Shorts for free).
 - [**Nostos**](https://github.com/Christian-Gennari/Nostos) - Local-first reading environment and digital study bridging EPUB/PDF reading, marginalia, audiobooks, and connected notes. SQLite storage, no accounts, no telemetry (GPL-3.0)
 - [**Nyxiontech PDF Tools**](https://tools.nyxiontech.com) - Browser PDF and image tools (merge, split, compress, sign, fill forms, redact, convert, OCR in English and Polish) with no backend, so files are never uploaded and no account is needed. A Windows build runs the same tools with no network at all. Open source (AGPL-3.0).
 - [**Obsidian**](https://obsidian.md/) - Powerful knowledge base on top of local markdown files
+- [**Off Grid AI Desktop**](https://github.com/off-grid-ai/OGAD) - Private AI assistant for macOS, Windows and Linux that runs models on your own computer: chat, image and video generation, file search, voice dictation and meeting notes. No account and no cloud; works offline once models are downloaded. Open source (AGPL-3.0), with an optional Pro upgrade (commercial, pay once).
 - [**PDF Guard**](https://getpdfguard.com) - Browser-based PDF editor: edit text, sign, merge and redact PDFs with all processing and storage on the device. Works offline, no account. Proprietary, freemium.
 - [**Offline.Ltd**](https://offline.ltd/) - Personalized single-file HTML tools forged to your life. One purchase, one HTML file you own and run fully offline forever; no account, no cloud, no phone-home. (commercial, pay once)
 - [**Open POS**](https://github.com/onepiece92/openPOS) - Point-of-sale app and cash register for small shops, cafes and food trucks on Android and iOS. Sales, products and customers are stored on the device, it runs without internet, and it has no account, subscription or ads. Open source (MIT).
@@ -81,6 +86,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Ripple**](https://ripplefocus.github.io/en/) - Local-only focus and parental control for Android and iOS 16+. Blocks short-video feeds while keeping chat. Parent unlock codes and anti-uninstall. No account, no cloud. Free APK/IPA.
 - [**Orkas**](https://github.com/Orkas-AI/Orkas) - Open-source desktop AI workforce where a Commander coordinates specialist agents through one chat while conversations, files, agent configuration, and model keys stay on-device
 - [**ResumeForge**](https://github.com/magicapple123/ResumeForge) - Local-first AI job-hunting suite: resume generation, job/application tracking, and interview prep. SQLite storage, no cloud, no account (MIT)
+- [**ScopeForge**](https://scopeforge.app/) - Open-source, offline-ready B2B scope, proposal, invoice, and client portal suite with 150 templates and 152 global currencies. Runs entirely locally in the browser or as a standalone single-file HTML bundle with optional BYOK sync. (MIT)
 - [**Notesnook**](https://github.com/streetwriters/notesnook) - Privacy-focused, end-to-end encrypted note-taking app
 - [**ScopeLens**](https://github.com/livastic-vm1-primary/scope-lens) - Free MIT-licensed English/Korean browser tool for reviewing freelancer project briefs against eight scope topics and exporting on-device Markdown checklists. No account or hosted AI inference required.
 - [**Screenpipe**](https://github.com/screenpipe/screenpipe) - Local-first screen and audio history searchable through a timeline, local API, and MCP; source-available under the Screenpipe Commercial License. Raw history stays on-device by default; configured cloud AI, transcription, sync, and integrations can transmit context off-device.
@@ -93,6 +99,10 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Yellow Tomato**](https://yellowtomato.app) - Pomodoro timer and distraction blocker for Chrome, iPhone and iPad. Sessions, tasks, streaks and stats are stored on the device, with no account and no server. (proprietary)
 - [**OATS**](https://github.com/ariso-ai/oats) - Open-source macOS meeting-notes app with live transcription, speaker labels, AI summaries, and optional fully offline on-device mode
 - [**VeilPress**](https://lukaslabs.top/veilpress) - Browser-local forensic PDF & scanned-document OCR redactor, Auto-PII scanner, and Bates exhibit studio. Files stay in browser RAM using self-hosted WebAssembly (pdf.js, Tesseract.js WASM OCR), works offline as an installable PWA, zero uploads and no account. (freemium, proprietary; free up to 5 pages/PDF)
+- [**Yuzool PDF Tools**](https://www.yuzool.com/pdf-tools/) - Browser PDF tools (fill in and sign, merge, compress) that work on the device, so files are never uploaded and no account is needed. (proprietary)
+- [**Inboxly**](https://actnow.dev/inboxly) - Native macOS email client with unified inbox, fast local search, keyboard-first triage, and local storage (15-day free trial, one-time purchase, beta, proprietary).
+- [**VoxtMini**](https://github.com/hehehai/VoxtMini) - Local-first macOS voice input app using on-device speech and LLM models to transcribe, translate, and rewrite in any app; no cloud or account required ([Website](https://actnow.dev/voxtmini)). Apache-2.0.
+- [**Infinity Vaults**](https://www.infinityvaults.com/) - Encrypted vault for iPhone that keeps photos, files, passwords, notes and AI chats on the device. No account or central server required. (proprietary, freemium).
 
 ### Design & Creative
 
@@ -100,12 +110,16 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**BoardEject**](https://github.com/royalpinto007/boardeject) - Local-first open-source Apple Freeform export and archival tool. Board data and assets remain on the user's Mac, with no account or cloud processing required.
 - [**DESIGN:OS Studio**](https://github.com/jangtrinh/design-os-studio) - Native desktop design editor that opens and saves .fig files on your device with no account or cloud, and a local MCP server so a coding agent can edit the open file. No telemetry. Free, source-available (PolyForm Shield 1.0.0).
 - [**Galta**](https://github.com/aha-labs-hq/galta) - AI canvas in a Chrome or Dia side panel for collecting web references with their sources; canvases, versions and conversations stay on the user's computer and work offline, and an agent (ChatGPT through Codex, or Claude Code) is optional. Open source (AGPL-3.0).
+- [**LocalFileKit**](https://www.getlocalfilekit.com/) - Browser-based image, audio/video and PDF tools (compress, resize and convert JPG, PNG, WebP and AVIF; MP4 to MP3, video compression and video to GIF; merge, split and rotate PDFs). Files are processed on the device and never uploaded, and no account is needed. Installable as a PWA, and pages already opened keep working offline. Free, ad-supported (proprietary).
+- [**LocalSR**](https://github.com/HerRei/local-upscale) - Desktop and phone app that upscales and restores photos and videos with AI models running on the device. Files are never uploaded and there is no account; models download once, then it works offline. MIT
+- [**PeelMyVideo**](https://peelmyvideo.com) - Browser-local green/blue-screen chroma key for video and images, with a keyframe editor and transparent WebM or PNG-sequence export. Files never leave the device; no account. (proprietary)
 - [**Penpot**](https://github.com/penpot/penpot) - Open-source design and prototyping platform (local-first capable)
+- [**Play Color by Number**](https://playcolorbynumber.com) - Browser-based dual-engine (pixel grid + smooth vector) color-by-number studio with 66 palettes, printable PDF worksheet export, and local photo-to-color-by-number conversion. All processing and save progress stay locally on device with zero uploads, no account, and no ads. Proprietary, free.
 - [**Quick Image Kit**](https://quickimagekit.com/) - Browser-local image compressor, resizer, converter, cropper and favicon generator, with exact-KB presets and exam photo/signature workflows. Files never leave the device and no account is required. (proprietary)
 - [**Stayput**](https://stayput.dev/) - Image, PDF, audio and video tools (convert, compress, trim, remove backgrounds) that run in the browser, so files stay on the device and are not uploaded. Works offline after one visit (AI-model tools need one online run first), with no account and a self-hosted, cookie-free usage counter. Open source (MIT).
+- [**Story Loom**](https://hannes-software.com/story-loom/) - Offline Fountain and Final Draft (.fdx) screenplay editor with bundled local multi-character stereo table reads and formatted PDF export.
 - [**tldraw**](https://github.com/tldraw/tldraw) - Infinite canvas SDK with local-first multiplayer
 - [**ToHD**](https://tohd.video/) - Browser-local AI video upscaler that turns 360p and 480p clips into 720p or 1080p with Real-ESRGAN on the user's own GPU through WebGPU; the video stays on the device and no account is needed. The in-browser engine is open source (MIT), optional cloud processing is paid. (proprietary, free in the browser)
-
 ### Development Tools
 
 - [**Linear**](https://linear.app/) - Issue tracking with exceptional offline support (proprietary)
@@ -191,6 +205,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Gun**](https://github.com/amark/gun) - Decentralized graph database
 - [**OrbitDB**](https://github.com/orbitdb/orbit-db) - P2P database on IPFS
 - [**Fireproof**](https://github.com/fireproof-storage/fireproof) - Embeddable CRDT database with verifiable storage
+- [**MongoLite**](https://github.com/semics-tech/mongolite) - MongoDB driver API on SQLite that runs in Node, the browser (sql.js) and Cloudflare Durable Objects, with optional replication to MongoDB or HTTP (MIT)
 
 ## Sync & Networking
 
@@ -250,6 +265,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### CLI Tools
 
+- [**irs-1099-iris-cli**](https://github.com/hanzili/irs-1099-iris-cli) - Offline, zero-dependency Node.js CLI and library for 2026 1099-NEC/MISC vendor classification, local EIN/SSN/ITIN validation with TTIN masking, and IRS IRIS Pub. 5717 CSV batching so taxpayer data never leaves disk (MIT)
 - [**isomorphic-git**](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript Git implementation
 - [**sql.js**](https://github.com/sql-js/sql.js) - SQLite compiled to JavaScript
 

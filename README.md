@@ -102,6 +102,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Inboxly**](https://actnow.dev/inboxly) - Native macOS email client with unified inbox, fast local search, keyboard-first triage, and local storage (15-day free trial, one-time purchase, beta, proprietary).
 - [**VoxtMini**](https://github.com/hehehai/VoxtMini) - Local-first macOS voice input app using on-device speech and LLM models to transcribe, translate, and rewrite in any app; no cloud or account required ([Website](https://actnow.dev/voxtmini)). Apache-2.0.
 - [**Infinity Vaults**](https://www.infinityvaults.com/) - Encrypted vault for iPhone that keeps photos, files, passwords, notes and AI chats on the device. No account or central server required. (proprietary, freemium).
+- [**YPipe**](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models (Ollama, llama.cpp, vLLM), bundled MCP runtimes, and scoped RAG (`KnowledgePipe Context`). Proprietary (free Community Edition); Apache-2.0 [INT8 ONNX extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor).
 
 ### Design & Creative
 

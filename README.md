@@ -103,6 +103,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**VoxtMini**](https://github.com/hehehai/VoxtMini) - Local-first macOS voice input app using on-device speech and LLM models to transcribe, translate, and rewrite in any app; no cloud or account required ([Website](https://actnow.dev/voxtmini)). Apache-2.0.
 - [**Infinity Vaults**](https://www.infinityvaults.com/) - Encrypted vault for iPhone that keeps photos, files, passwords, notes and AI chats on the device. No account or central server required. (proprietary, freemium).
 - [**Youtube Advanced Suite**](https://github.com/nicklaunches/youtube-advanced-suite) - Captures your own YouTube Studio channel analytics into a SQLite history on your machine; the dashboard, CSV/JSON/NDJSON export and a read-only MCP server for AI agents all work offline from that local data, and only a capture goes online. Unofficial, not affiliated with YouTube or Google (MIT)
+- [Shiye (Page Memory)](https://shiye.app/en/) - Open-source (MIT), 100% local-first Chrome extension for saving unread tabs and full-text searching read pages in IndexedDB with zero accounts and zero cloud upload. ([GitHub](https://github.com/bearcatty/page-memory))
 
 ### Design & Creative
 

@@ -51,6 +51,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Actual**](https://github.com/actualbudget/actual) - Privacy-focused personal finance management
 - [**AFFiNE**](https://github.com/toeverything/AFFiNE) - Next-gen knowledge base combining planning, sorting, and creating. Open-source Notion alternative
 - [**Anytype**](https://github.com/anyproto/anytype-ts) - Local-first, P2P knowledge management and collaboration tool
+- [**Appbooks**](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Parsing and the ledger run in the browser (Rust compiled to WebAssembly) and files are never uploaded; there is no sync or account. (proprietary, freemium)
 - [**Bangle.io**](https://github.com/bangle-io/bangle-io) - Web-native markdown note-taking app with local storage
 - [**BaseHalf**](https://github.com/Pointa-Labs/basehalf) - Opens a folder as a canvas where every file is a card, with AI agents working beside it on the same files. The folder is the only storage: connections are lines of text in Markdown notes, with no account and no server. macOS. Open source (Apache-2.0).
 - [**Bracemark**](https://bracemark.com) - Bookmark manager for the web, iOS, Android and browsers. The library is stored on each device and opens, searches and saves edits offline; an account syncs it between devices with end-to-end encryption. Source on GitHub (AGPL-3.0). (commercial, freemium; free up to 200 links)

@@ -130,6 +130,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 
 - [git-annex](https://git-annex.branchable.com/) - Open-source (AGPL-3.0) distributed file management and multi-device synchronization tool built on Git, keeping primary file copies under user control across offline and online devices.
 - [Resilio Sync](https://www.resilio.com/sync/) - Proprietary desktop peer-to-peer file sync (free for non-commercial use with license registration and activation) that keeps fully synced files in ordinary folders accessible offline and supports LAN-only sync. Internet sync can use Resilio's tracker for peer discovery and its relay for encrypted transfers, shared folder links open a Resilio-hosted page, and desktop update checks are configurable.
+- [Rustle Sync](https://github.com/zhongkechen/rustle-sync) - Open-source (MPL-2.0, alpha) peer-to-peer file synchronization daemon and web UI that stores synced files in ordinary local folders accessible offline, with optional selective sync, local archiving, and encrypted ciphertext-only replicas. Peers sync directly over LAN discovery or known addresses with no vendor-operated servers, cloud accounts, or default tracker/relay; optional tracker, relay, DHT bootstrap, and share-link landing pages can be self-hosted via its Hub mode.
 - [Syncthing](https://github.com/syncthing/syncthing) - Open-source (MPL-2.0) decentralized peer-to-peer continuous file synchronization application with no central server, keeping primary copies on each user's devices.
 
 ### Maps, GIS & Field Data

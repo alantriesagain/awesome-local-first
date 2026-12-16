@@ -122,6 +122,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Story Loom**](https://hannes-software.com/story-loom/) - Offline Fountain and Final Draft (.fdx) screenplay editor with bundled local multi-character stereo table reads and formatted PDF export.
 - [**tldraw**](https://github.com/tldraw/tldraw) - Infinite canvas SDK with local-first multiplayer
 - [**ToHD**](https://tohd.video/) - Browser-local AI video upscaler that turns 360p and 480p clips into 720p or 1080p with Real-ESRGAN on the user's own GPU through WebGPU; the video stays on the device and no account is needed. The in-browser engine is open source (MIT), optional cloud processing is paid. (proprietary, free in the browser)
+- [**TrueDraft CAD**](https://www.truedraftcad.com) - Open-source browser-native 2D/3D architectural floor plan CAD studio with local auto-save, AutoCAD DXF import/export, scaled Blueprint PDFs, and watertight 3D-print STL export—no account required to draft. (AGPL-3.0)
 ### Development Tools
 
 - [**Linear**](https://linear.app/) - Issue tracking with exceptional offline support (proprietary)

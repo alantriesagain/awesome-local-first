@@ -292,6 +292,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**DiffToRule**](https://github.com/codercor/difftorule) - Local-first browser workbench and CLI that turns before-and-after ERP spreadsheets into deterministic CTE SQL, counterfactual Q(x) clarification, and governed 3-lane workflows (MIT)
 - [**irs-1099-iris-cli**](https://github.com/hanzili/irs-1099-iris-cli) - Offline, zero-dependency Node.js CLI and library for 2026 1099-NEC/MISC vendor classification, local EIN/SSN/ITIN validation with TTIN masking, and IRS IRIS Pub. 5717 CSV batching so taxpayer data never leaves disk (MIT)
 - [**isomorphic-git**](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript Git implementation
+- [**podfreeze**](https://github.com/ntoledo319/podfreeze) - Offline, zero-dependency CLI and client-side browser scanner that audits iOS `Podfile` and `Podfile.lock` dependencies for CocoaPods trunk-freeze exposure so manifests never leave the device (MIT)
 - [**sql.js**](https://github.com/sql-js/sql.js) - SQLite compiled to JavaScript
 - [**takhrij**](https://github.com/codercor/takhrij) - Offline deterministic Rust and WebAssembly citation verifier, SARIF 2.1.0 linter, and read-only MCP server for Quranic verses and classical Arabic hadiths with zero network or LLM calls (MIT)
 

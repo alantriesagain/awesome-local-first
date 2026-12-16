@@ -69,6 +69,7 @@ El software de enfoque local-first prioriza el almacenamiento y procesamiento de
 - [**Linear**](https://linear.app/) - Seguimiento de problemas con soporte offline excepcional (propietario)
 - [**Claw Task Hub**](https://github.com/Catfish-75/claw-task-hub) - Hub de tareas local-first respaldado por SQLite para agentes de IA y flujos de trabajo de orquestación de agentes
 - [**Radicle**](https://github.com/radicle-dev/radicle-interface) - Colaboración de código P2P construida sobre Git
+- [**Verre**](https://github.com/EveningStudy/verre) - Espacio de trabajo nativo en Rust (escritorio y web) para ejecutar Claude Code, Codex y 20 agentes ACP en una ventana. Las sesiones, registros JSON y modelos de voz offline permanecen en tu máquina bajo ~/.verre, sin cuenta ni telemetría (MIT)
 
 ### Comunicación
 

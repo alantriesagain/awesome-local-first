@@ -41,6 +41,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### Productivity & Knowledge Management
 
+- [**Can**](https://can.zeeland.studio/) - Local-first infinite canvas for notes, documents, images, flowcharts, and mind maps on Web (IndexedDB) and macOS (SQLite), with a built-in MCP server and embeddable React SDK; no account required. (proprietary, free)
 - [**ImgFlow**](https://imgflow.taoliapp.com/en/) - Free browser-local image compressor and converter (PNG/JPG/HEIC/WebP/AVIF, target-size compress). Files never leave the device; no account required. (proprietary)
 - [Persona](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace: notes, tasks and AI chat. Plain markdown files, no accounts, no cloud. MIT.
 - [**Skykeep**](https://github.com/YashwanthKamireddi/Skykeep) - Desktop apps for iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos on Linux and Windows. The whole library lives on the device and edits made offline sync later. GPL-3.0.

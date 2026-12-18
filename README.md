@@ -201,7 +201,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**VLCN (cr-sqlite)**](https://github.com/vlcn-io/cr-sqlite) - Convergent, replicated SQLite for distributed apps
 - [**Zero**](https://github.com/rocicorp/zero) - Local-first, reactive database sync for TypeScript
 - [**Pulsify**](https://pulsify.cloud) - Typed CRDT documents for TypeScript, with local persistence (IndexedDB, Electron, Tauri) and sync through a self-hosted server (PostgreSQL, SQLite, RocksDB) or the managed Pulsify Cloud. Apache-2.0 ([repo](https://github.com/Gin-Quin/pulsify))
-- [**Ditto**](https://www.ditto.com) - P2P database for edge and mobile (commercial)
+- [**Ditto**](https://www.ditto.com) - Offline-first document database and edge sync platform with peer-to-peer and server sync (commercial)
 - [**Vibes DIY**](https://vibes.diy/) - Describe an app in a sentence and get a web app whose database is a local replica on each device, synced live between users ([how it works](https://good.vibes.diy/blog/where-your-data-lives)) (proprietary)
 
 ### Starter Kits & Boilerplates

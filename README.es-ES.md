@@ -92,7 +92,7 @@ El software de enfoque local-first prioriza el almacenamiento y procesamiento de
 - [**Verdant**](https://github.com/a-type/verdant) - Framework para aplicaciones React local-first
 - [**VLCN (cr-sqlite)**](https://github.com/vlcn-io/cr-sqlite) - SQLite convergente y replicado para aplicaciones distribuidas
 - [**Zero**](https://github.com/rocicorp/zero) - Sincronización de base de datos reactiva local-first para TypeScript
-- [**Ditto**](https://www.ditto.com) - Base de datos P2P para edge y móvil (comercial)
+- [**Ditto**](https://www.ditto.com) - Base de datos documental que funciona sin conexión y plataforma de sincronización en el edge, con replicación entre pares y con servidores (comercial)
 
 ### Kits de Inicio y Plantillas Base
 

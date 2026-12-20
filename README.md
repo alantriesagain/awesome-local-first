@@ -125,6 +125,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Design & Spatial Canvases
 
 - [Muse](https://museapp.com/) - Proprietary offline-first spatial thinking canvas for Mac and iPad with local-first document storage, export options, and optional multi-device sync and collaboration.
+- [TheFaceRatio](https://thefaceratio.com/) - Free browser-local WebAssembly 478-landmark facial geometry, HVID millimeter eyewear sizing, and 12-season OKLab color analysis tool running client-side with zero uploads for local scans and no account required (MIT companion math library on GitHub).
 
 ### File Sync & Storage
 

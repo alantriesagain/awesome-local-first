@@ -171,6 +171,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 - [**Secure Scuttlebutt**](https://github.com/ssbc/ssb-server) - P2P communication protocol and social network
 - [**Berty**](https://github.com/berty/berty) - Privacy-first messaging app with offline-first capabilities
+- [**DraftGuard**](https://github.com/deswear/draftguard) - Local-first Chrome and Firefox extension for WhatsApp Web that drafts replies using a local knowledge base, follow-up queue with JSON backup/restore, sample-based style profile, and pre-send IBAN/card/OTP guardrails via local Ollama or BYOK APIs (zero auto-send, zero telemetry; MIT open-core, optional one-time Pro).
 
 ### Health & Fitness
 

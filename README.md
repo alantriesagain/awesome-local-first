@@ -180,6 +180,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Lightweight Baby**](https://lightweight.h0b0.dev/) - Gym workout log for iOS where every set is stored in a database on the phone, with no account, no server and no sync. Full backup file and CSV export (proprietary, free)
 - [**nobro.app**](https://nobro.app/) - Minimalist offline-first workout program tracker. State and editable program live in localStorage, no backend. PWA, 11 locales
 - [**OpenMat Live**](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform (live brackets, matside scorekeeping, and HDMI TV scoreboards) storing signed tournament snapshots in browser DuckDB-Wasm OPFS and syncing over LAN/WebRTC when gym Wi-Fi drops. No spectator accounts required.
+- [**Water Buddy**](https://zhukovskyi.space/apps/water-buddy/) - Water intake tracker for iPhone and Android with reminders and a small drop character that reacts to what you drink. Drinks and history stay on the device, with no account and no server; only in-app purchases go through the app store. (proprietary, freemium)
 
 ### Games & Tabletop
 

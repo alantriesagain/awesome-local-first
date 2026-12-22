@@ -166,6 +166,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Verre**](https://github.com/EveningStudy/verre) - Native Rust desktop and web workspace for running Claude Code, Codex and 20 ACP coding agents in one window. Sessions, wire logs and optional offline voice models stay on your machine under ~/.verre, with no account, cloud backend or telemetry (MIT)
 - [**Wayfarer**](https://wayfarer.ashwinsathian.com) - API client that opens in a browser tab. Collections, history and an encrypted secrets vault stay in IndexedDB, it loads offline after one visit, and there is no account or backend (MIT)
 - [**Praxi-Bot**](https://emreocel.com/en/projects/praxi-bot/) - Local-first, open-source desktop AI agent written in Rust and Tauri; a daemon on the user's machine runs agents that work with files, the shell, the browser and desktop apps, and a permission engine checks every tool call before it runs. Apache-2.0.
+- [**Sephira**](https://github.com/Allan-Ngugi-Nganga/sephira) - Local-first memory server for coding agents: reads the transcripts Claude Code, Codex CLI, Cursor and seven other tools already write to disk, then serves scoped memory over MCP with a hash-chained audit log. One Go binary, SQLite default. Apache-2.0.
 
 ### Communication
 

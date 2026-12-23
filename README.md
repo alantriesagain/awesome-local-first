@@ -180,6 +180,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Lightweight Baby**](https://lightweight.h0b0.dev/) - Gym workout log for iOS where every set is stored in a database on the phone, with no account, no server and no sync. Full backup file and CSV export (proprietary, free)
 - [**nobro.app**](https://nobro.app/) - Minimalist offline-first workout program tracker. State and editable program live in localStorage, no backend. PWA, 11 locales
 - [**OpenMat Live**](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform (live brackets, matside scorekeeping, and HDMI TV scoreboards) storing signed tournament snapshots in browser DuckDB-Wasm OPFS and syncing over LAN/WebRTC when gym Wi-Fi drops. No spectator accounts required.
+- [**SuperbillOrbit**](https://superbillorbit.runlocaltools.com/) - Browser-based superbill and Good Faith Estimate (GFE) generator for US mental health clinicians: client, session and diagnosis entries exported as PDF, with no account and no upload. Records stay in the browser (IndexedDB/localStorage); free core with an optional lifetime Pro license. (proprietary, freemium)
 
 ### Games & Tabletop
 

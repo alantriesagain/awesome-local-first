@@ -127,6 +127,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**PayDesk Studio**](https://vutantai95.github.io/paydesk-tools/) - Offline-first browser invoicing, bulk EMVCo VietQR, and Web3 crypto payment-link toolkit that runs 100% locally in the browser with zero server uploads or accounts required ([GitHub](https://github.com/vutantai95/paydesk-tools)). MIT / freemium.
 - [**Stenografista**](https://github.com/pantafive/stenografista) - macOS call recorder that keeps recordings on the Mac and transcribes them, labels speakers and writes summaries with local models; no account or cloud service.
 - [**BillWrapped 2026**](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) - Zero-upload browser-local personal finance analyzer that merges WeChat Pay (UTF-8) and Alipay (native GBK decoding) annual CSV statements on-device, deduplicates internal transfers, and renders shareable 9:16 year-in-review cards (MIT).
+- [**Zib**](https://github.com/Santiago1971/zib) - Zero-knowledge family emergency vault with client-side AES-GCM encryption, printable offline 2-of-4 Shamir QR PDFs, and a local Python CLI; no account required ([Website](https://zib.botvow.org)). MIT.
 
 ### Design & Creative
 

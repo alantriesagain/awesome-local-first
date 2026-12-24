@@ -151,6 +151,8 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**tldraw**](https://github.com/tldraw/tldraw) - Infinite canvas SDK with local-first multiplayer
 - [**ToHD**](https://tohd.video/) - Browser-local AI video upscaler that turns 360p and 480p clips into 720p or 1080p with Real-ESRGAN on the user's own GPU through WebGPU; the video stays on the device and no account is needed. The in-browser engine is open source (MIT), optional cloud processing is paid. (proprietary, free in the browser)
 - [**TrueDraft CAD**](https://www.truedraftcad.com) - Open-source browser-native 2D/3D architectural floor plan CAD studio with local auto-save, AutoCAD DXF import/export, scaled Blueprint PDFs, and watertight 3D-print STL export—no account required to draft. (AGPL-3.0)
+- [**VidTSX Studio**](https://github.com/hassancs91/VidTSX-STUDIO) - Windows video editor and motion graphics app. Projects, media and renders stay on your PC, with no account. Whisper transcription and image and video models can run offline; cloud AI is optional and uses your own keys. Local MCP server for coding agents, off by default. Free, source-available (FSL-1.1-MIT).
+
 ### Development Tools
 
 - [**Linear**](https://linear.app/) - Issue tracking with exceptional offline support (proprietary)

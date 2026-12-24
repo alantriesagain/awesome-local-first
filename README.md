@@ -42,6 +42,7 @@ Local-first software prioritizes local data storage and processing while enablin
 ### Productivity & Knowledge Management
 
 - [**Can**](https://can.zeeland.studio/) - Local-first infinite canvas for notes, documents, images, flowcharts, and mind maps on Web (IndexedDB) and macOS (SQLite), with a built-in MCP server and embeddable React SDK; no account required. (proprietary, free)
+- [**PDFOnce**](https://pdfonce.app/) - 48 browser-local PDF tools (edit, merge, compress, sign, redact, WASM OCR) that process files entirely on your device with zero uploads; no account required. (proprietary, freemium)
 - [**ImgFlow**](https://imgflow.taoliapp.com/en/) - Free browser-local image compressor and converter (PNG/JPG/HEIC/WebP/AVIF, target-size compress). Files never leave the device; no account required. (proprietary)
 - [Persona](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace: notes, tasks and AI chat. Plain markdown files, no accounts, no cloud. MIT.
 - [**Renewal Brake**](https://latchanddial.gumroad.com/l/renewal-brake) - Single-file offline browser workspace for tracking SaaS renewal dates, notice-period cutoffs, and seat utilization with local CSV/JSON export and zero cloud accounts or telemetry. (proprietary, commercial)
@@ -131,6 +132,7 @@ Local-first software prioritizes local data storage and processing while enablin
 ### Design & Creative
 
 - [**Pic2Vector**](https://pic2vector.com/) - Free browser-local PNG/JPG/WebP→layered SVG converter. Tracing runs on-device with WebAssembly (vtracer); images never uploaded; no account. (proprietary)
+- [**MeshShift**](https://meshshift.app/) - Browser-local 3D printing file converter, STL editor, and mesh checker (STL, 3MF, OBJ, GLB, STEP) that converts CAD/mesh files on-device without uploading; no account required. (proprietary, freemium)
 - [**Backbeat Forge**](https://hannes-software.com/backbeat-forge/) - Offline native desktop drum transcription workbench that separates drum tracks locally into editable 5-line drum sheet music, a 10-piece groove grid, Drumless backing stems, and MusicXML/MIDI/PDF exports with no cloud upload or account. (proprietary, free Community Edition)
 - [**BoardEject**](https://github.com/royalpinto007/boardeject) - Local-first open-source Apple Freeform export and archival tool. Board data and assets remain on the user's Mac, with no account or cloud processing required.
 - [**DESIGN:OS Studio**](https://github.com/jangtrinh/design-os-studio) - Native desktop design editor that opens and saves .fig files on your device with no account or cloud, and a local MCP server so a coding agent can edit the open file. No telemetry. Free, source-available (PolyForm Shield 1.0.0).

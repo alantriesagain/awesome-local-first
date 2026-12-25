@@ -114,6 +114,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Stackboard**](https://github.com/swole/stackboard) - New tab page for Chrome, Edge and Brave that shows the browser's own bookmarks as a board of spaces and stacks. Everything stays in the browser's bookmarks and local storage, with no account and no server, and browser sync carries it between computers. Open source (MIT), with an optional paid tier.
 - [**TidGi**](https://github.com/tiddly-gittly/TidGi-Desktop) - Personal knowledge base with Git backup
 - [**TiddlyWiki**](https://github.com/Jermolene/TiddlyWiki5) - Self-contained JavaScript wiki
+- [**Vardgo EU Pay Transparency Diagnostic**](https://www.vardgo.com/pay-transparency/) - Free browser-local EU Article 9 gender pay gap diagnostic and 5% remediation budget simulator. Payroll CSV files are parsed and calculated in the browser and are not uploaded. (proprietary, free)
 - [**Volon**](https://github.com/danielgolden/volon) - Plain text, markdown-focused notes app
 - [**Weft**](https://wefthours.com) - Time tracker and invoicing app for freelancers who bill by the hour. Entries, clients and invoices are stored in the browser on your own device, it works offline as an installable web app, and there is no account or server for your data. (commercial, pay once; time tracking is free)
 - [**Yellow Tomato**](https://yellowtomato.app) - Pomodoro timer and distraction blocker for Chrome, iPhone and iPad. Sessions, tasks, streaks and stats are stored on the device, with no account and no server. (proprietary)

@@ -115,6 +115,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**TidGi**](https://github.com/tiddly-gittly/TidGi-Desktop) - Personal knowledge base with Git backup
 - [**TiddlyWiki**](https://github.com/Jermolene/TiddlyWiki5) - Self-contained JavaScript wiki
 - [**Volon**](https://github.com/danielgolden/volon) - Plain text, markdown-focused notes app
+- [**VoxCarrel**](https://github.com/gemglobalventures/voxcarrel) - Native macOS library manager for audiobooks, ebooks and comics, kept as ordinary folders with a SQLite database on the Mac. No account; online book lookup is optional (AGPL-3.0, with a paid Pro tier)
 - [**Weft**](https://wefthours.com) - Time tracker and invoicing app for freelancers who bill by the hour. Entries, clients and invoices are stored in the browser on your own device, it works offline as an installable web app, and there is no account or server for your data. (commercial, pay once; time tracking is free)
 - [**Yellow Tomato**](https://yellowtomato.app) - Pomodoro timer and distraction blocker for Chrome, iPhone and iPad. Sessions, tasks, streaks and stats are stored on the device, with no account and no server. (proprietary)
 - [**OATS**](https://github.com/ariso-ai/oats) - Open-source macOS meeting-notes app with live transcription, speaker labels, AI summaries, and optional fully offline on-device mode

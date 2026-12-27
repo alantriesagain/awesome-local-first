@@ -287,6 +287,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**idb**](https://github.com/jakearchibald/idb) - IndexedDB wrapper with promises
 - [**Dexie.js**](https://github.com/dexie/Dexie.js) - Minimalistic IndexedDB wrapper
 - [**IndexedDB API**](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) - Native browser storage
+- [**What is IndexedDB?**](https://html5advent.com/guides/indexeddb) - Guide to the native API: opening a database and onupgradeneeded, transactions, indexes, storage limits per browser, and when to pick it over localStorage
 
 ## Developer Tools
 

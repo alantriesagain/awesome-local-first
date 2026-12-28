@@ -168,6 +168,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Praxi-Bot**](https://emreocel.com/en/projects/praxi-bot/) - Local-first, open-source desktop AI agent written in Rust and Tauri; a daemon on the user's machine runs agents that work with files, the shell, the browser and desktop apps, and a permission engine checks every tool call before it runs. Apache-2.0.
 
 ### Communication
+- [**Alook**](https://alook.ai/discord-alternative) - Open-source (Apache-2.0) local-first team and community chat workspace connecting local AI coding agents (Claude Code, Codex, OpenCode) with human teammates, zero per-seat fees ([GitHub](https://github.com/alookai/alook))
 
 - [**Secure Scuttlebutt**](https://github.com/ssbc/ssb-server) - P2P communication protocol and social network
 - [**Berty**](https://github.com/berty/berty) - Privacy-first messaging app with offline-first capabilities

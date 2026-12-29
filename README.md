@@ -203,6 +203,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Pulsify**](https://pulsify.cloud) - Typed CRDT documents for TypeScript, with local persistence (IndexedDB, Electron, Tauri) and sync through a self-hosted server (PostgreSQL, SQLite, RocksDB) or the managed Pulsify Cloud. Apache-2.0 ([repo](https://github.com/Gin-Quin/pulsify))
 - [**Ditto**](https://github.com/getditto/ditto) - P2P database for edge and mobile (commercial)
 - [**Vibes DIY**](https://vibes.diy/) - Describe an app in a sentence and get a web app whose database is a local replica on each device, synced live between users ([how it works](https://good.vibes.diy/blog/where-your-data-lives)) (proprietary)
+- [**Krate**](https://github.com/incyashraj/krate) - App runtime where each app is one small file that keeps its data on your device, works offline, and can share data between people with an invite code. MIT or Apache-2.0
 
 ### Starter Kits & Boilerplates
 

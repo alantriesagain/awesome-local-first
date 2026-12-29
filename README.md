@@ -181,7 +181,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**nobro.app**](https://nobro.app/) - Minimalist offline-first workout program tracker. State and editable program live in localStorage, no backend. PWA, 11 locales
 - [**OpenMat Live**](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform (live brackets, matside scorekeeping, and HDMI TV scoreboards) storing signed tournament snapshots in browser DuckDB-Wasm OPFS and syncing over LAN/WebRTC when gym Wi-Fi drops. No spectator accounts required.
 
-- [DailyFate](https://dahdaw213.github.io/dailyfate-site/) - Bilingual (EN/ZH) local-first morning companion and mental strength PWA with 4 adaptive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards. All conversations, notes, and memories stay privately on your device with no account required.
+- [**DailyFate**](https://dahdaw213.github.io/dailyfate-site/) - Bilingual (EN/ZH) local-first morning companion and mental strength PWA with 4 adaptive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards. All conversations, notes, and memories stay privately on your device with no account required.
 
 ### Games & Tabletop
 

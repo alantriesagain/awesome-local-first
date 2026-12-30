@@ -155,6 +155,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**YuzuKit**](https://yuzukit.com/) - Free browser toolkit for PDF, image and Korean HWPX files that merges, compresses, redacts, converts and views documents on the device, with no account and no upload. (proprietary, free; ad-supported)
 - [**Outlayr**](https://github.com/tryoutlayr/outlayr) - Local-first expense tracker, budget app, and subscription tracker for iPhone, Android, and web; ledger lives on-device with optional sync, no ads, and 165 currencies. (GPL-3.0)
 
+- [Word Atlas (Ciguang)](https://api.billswise.cn/app/en/) - 100% offline, zero-ad native iOS academic English vocabulary app powered by local SQLite, native Swift FSRS-6 spaced repetition, and an open-source CC BY 4.0 illustrated lexicon ([GitHub](https://github.com/designfuchen/word-atlas)).
 
 ### Design & Creative
 

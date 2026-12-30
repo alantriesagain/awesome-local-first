@@ -42,6 +42,7 @@ Local-first software prioritizes local data storage and processing while enablin
 ### Productivity & Knowledge Management
 
 - [**Can**](https://can.zeeland.studio/) - Local-first infinite canvas for notes, documents, images, flowcharts, and mind maps on Web (IndexedDB) and macOS (SQLite), with a built-in MCP server and embeddable React SDK; no account required. (proprietary, free)
+- [**DrawMini**](https://drawmini.com) - Free Paint 11 layout drawing app in the browser for people without Windows. Work is saved locally, it installs as a PWA and needs no account. (proprietary, free)
 - [**ImgFlow**](https://imgflow.taoliapp.com/en/) - Free browser-local image compressor and converter (PNG/JPG/HEIC/WebP/AVIF, target-size compress). Files never leave the device; no account required. (proprietary)
 - [Persona](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace: notes, tasks and AI chat. Plain markdown files, no accounts, no cloud. MIT.
 - [**Renewal Brake**](https://latchanddial.gumroad.com/l/renewal-brake) - Single-file offline browser workspace for tracking SaaS renewal dates, notice-period cutoffs, and seat utilization with local CSV/JSON export and zero cloud accounts or telemetry. (proprietary, commercial)

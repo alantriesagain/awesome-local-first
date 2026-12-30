@@ -371,6 +371,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**isomorphic-git**](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript Git implementation
 - [**PDF Bastion**](https://github.com/pdfbastion/pdfbastion) - Command-line tool and TypeScript library that merge, split, compress, redact, sign, compare and OCR PDF files on the device. They make no network request, so documents stay on disk and the tool works offline once installed (MIT)
 - [**podfreeze**](https://github.com/ntoledo319/podfreeze) - Offline, zero-dependency CLI and client-side browser scanner that audits iOS `Podfile` and `Podfile.lock` dependencies for CocoaPods trunk-freeze exposure so manifests never leave the device (MIT)
+- [**redactseal-verify**](https://github.com/Able-rip/redactseal-verify) - Local, read-only CLI that verifies listed sensitive terms were actually removed from a redacted PDF (not just covered), with exit codes and `--json` output; files never leave your machine
 - [**sql.js**](https://github.com/sql-js/sql.js) - SQLite compiled to JavaScript
 - [**takhrij**](https://github.com/codercor/takhrij) - Offline deterministic Rust and WebAssembly citation verifier, SARIF 2.1.0 linter, and read-only MCP server for Quranic verses and classical Arabic hadiths with zero network or LLM calls (MIT)
 

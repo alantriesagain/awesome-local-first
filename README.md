@@ -237,6 +237,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Water Buddy**](https://zhukovskyi.space/apps/water-buddy/) - Water intake tracker for iPhone and Android with reminders and a small drop character that reacts to what you drink. Drinks and history stay on the device, with no account and no server; only in-app purchases go through the app store. (proprietary, freemium)
 - [**SuperbillOrbit**](https://superbillorbit.runlocaltools.com/) - Browser-based superbill and Good Faith Estimate (GFE) generator for US mental health clinicians: client, session and diagnosis entries exported as PDF, with no account and no upload. Records stay in the browser (IndexedDB/localStorage); free core with an optional lifetime Pro license. (proprietary, freemium)
 - [**Velorki**](https://github.com/orkitec/velorki) - Bike route planner, navigation and ride recorder for iOS, Android and the web. Routes and rides stay on the device, routing works offline in downloaded regions, and sync is optional through your own iCloud or Google Drive (AGPL-3.0)
+- [**RELAE**](https://github.com/Lyrapower/bodymap) - 3D body map for recording where it hurts, layer by layer from skin to bone, with a one-page summary for a doctor's visit. Entries stay in the browser, with no account, and it works offline (AGPL-3.0)
 
 ### Games & Tabletop
 

@@ -201,6 +201,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**BarterScore Engine**](https://github.com/barterscoreengine/barterscore) - Zero-dependency, local-first JavaScript library calculating barter parity for survival goods and human services. Apache-2.0
 - [**Ruvo**](https://github.com/nri99/ruvo) - AI agents and a coding agent that run on your own PC with local llama.cpp models; tasks, files and history stay on your machine, and cloud models are optional and off by default (MIT)
 - [**Relay**](https://github.com/yuzhang-zhong/Relay) - Visual multi-agent workspace with human approval checkpoints and versioned handoffs between tasks; boards and run records stay in browser localStorage or a local app-data folder, with a zero-setup browser demo and a portable Windows app that can connect local Codex CLI or OpenAI, Claude and Gemini keys (MIT)
+- [**Sephira**](https://github.com/Allan-Ngugi-Nganga/sephira) - Local-first memory server for coding agents: reads the transcripts Claude Code, Codex CLI, Cursor and seven other tools already write to disk, then serves scoped memory over MCP with a hash-chained audit log. One Go binary, SQLite default. Apache-2.0.
 
 ### Communication
 

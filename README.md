@@ -223,6 +223,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**nobro.app**](https://nobro.app/) - Minimalist offline-first workout program tracker. State and editable program live in localStorage, no backend. PWA, 11 locales
 - [**OpenMat Live**](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform (live brackets, matside scorekeeping, and HDMI TV scoreboards) storing signed tournament snapshots in browser DuckDB-Wasm OPFS and syncing over LAN/WebRTC when gym Wi-Fi drops. No spectator accounts required.
 - [**Water Buddy**](https://zhukovskyi.space/apps/water-buddy/) - Water intake tracker for iPhone and Android with reminders and a small drop character that reacts to what you drink. Drinks and history stay on the device, with no account and no server; only in-app purchases go through the app store. (proprietary, freemium)
+- [**SuperbillOrbit**](https://superbillorbit.runlocaltools.com/) - Browser-based superbill and Good Faith Estimate (GFE) generator for US mental health clinicians: client, session and diagnosis entries exported as PDF, with no account and no upload. Records stay in the browser (IndexedDB/localStorage); free core with an optional lifetime Pro license. (proprietary, freemium)
 
 ### Games & Tabletop
 

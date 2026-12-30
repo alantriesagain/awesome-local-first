@@ -118,6 +118,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**TidGi**](https://github.com/tiddly-gittly/TidGi-Desktop) - Personal knowledge base with Git backup
 - [**TiddlyWiki**](https://github.com/Jermolene/TiddlyWiki5) - Self-contained JavaScript wiki
 - [**ToolsKo.com**](https://toolsko.com) - Free browser tools (PDF, image, calculators) that run locally in your browser; files are never uploaded. (proprietary)
+- [**Toxvas**](https://toxvas.space/) - Infinite canvas for Mac where every card is a plain Markdown file in a folder you own, with a CLI and MCP server so AI agents can read and write the workspace while the app is closed. 7-day free trial, then $9 one-time; no account, no cloud, no telemetry. (proprietary)
 - [**Volon**](https://github.com/danielgolden/volon) - Plain text, markdown-focused notes app
 - [**Weft**](https://wefthours.com) - Time tracker and invoicing app for freelancers who bill by the hour. Entries, clients and invoices are stored in the browser on your own device, it works offline as an installable web app, and there is no account or server for your data. (commercial, pay once; time tracking is free)
 - [**Yellow Tomato**](https://yellowtomato.app) - Pomodoro timer and distraction blocker for Chrome, iPhone and iPad. Sessions, tasks, streaks and stats are stored on the device, with no account and no server. (proprietary)

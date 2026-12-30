@@ -246,6 +246,8 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Velorki**](https://github.com/orkitec/velorki) - Bike route planner, navigation and ride recorder for iOS, Android and the web. Routes and rides stay on the device, routing works offline in downloaded regions, and sync is optional through your own iCloud or Google Drive (AGPL-3.0)
 - [**RELAE**](https://github.com/Lyrapower/bodymap) - 3D body map for recording where it hurts, layer by layer from skin to bone, with a one-page summary for a doctor's visit. Entries stay in the browser, with no account, and it works offline (AGPL-3.0)
 
+- [**DailyFate**](https://dahdaw213.github.io/dailyfate-site/) - Bilingual (EN/ZH) local-first morning companion and mental strength PWA with 4 adaptive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards. All conversations, notes, and memories stay privately on your device with no account required.
+
 ### Games & Tabletop
 
 - [**8th Rank**](https://github.com/Abhiraj-Tulsyan/eighth-rank) - Chess trainer for Windows, macOS, Linux and Android with lessons, puzzles, games against Stockfish and analysis that all work offline with no account; games, puzzles and progress stay in a local database on the device, and optional online games with friends go through an end-to-end encrypted relay (GPL-3.0)

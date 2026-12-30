@@ -226,6 +226,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Agent Garden**](https://github.com/Xelson431/agent-garden) - Local-first pixel-art diorama that visualizes live OpenCode, Claude Code and Codex sessions in a tiny village: read-only adapters, nine 4K maps, a project switcher and synthesized ambient sound (MIT).
 - [**Dawnstack**](https://github.com/ydlixd/Dawnstack) - Local-first desktop workspace for managing multiple local coding-agent CLIs, with sessions stored in local SQLite and an optional self-hosted Java service for team sharing and sync. Apache-2.0.
 - [**Shomer**](https://github.com/Allan-Ngugi-Nganga/shomer) - Local-first Go firewall for coding agents that blocks secret exfiltration, unknown outbound calls and destructive commands, and keeps its audit log in a local SQLite database. Apache-2.0.
+- [**Hangar**](https://github.com/hangar-ops/hangar) - Runs Claude Code, Codex and Antigravity automations on your own machine on a schedule, on events or by hand, confines each run to what its definition allows, and holds every outward action as a draft you approve; runs, costs and decisions stay on your machine (MIT OR Apache-2.0)
 
 ### Communication
 

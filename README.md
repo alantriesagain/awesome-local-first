@@ -225,6 +225,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Sephira**](https://github.com/Allan-Ngugi-Nganga/sephira) - Local-first memory server for coding agents: reads the transcripts Claude Code, Codex CLI, Cursor and seven other tools already write to disk, then serves scoped memory over MCP with a hash-chained audit log. One Go binary, SQLite default. Apache-2.0.
 - [**Agent Garden**](https://github.com/Xelson431/agent-garden) - Local-first pixel-art diorama that visualizes live OpenCode, Claude Code and Codex sessions in a tiny village: read-only adapters, nine 4K maps, a project switcher and synthesized ambient sound (MIT).
 - [**Dawnstack**](https://github.com/ydlixd/Dawnstack) - Local-first desktop workspace for managing multiple local coding-agent CLIs, with sessions stored in local SQLite and an optional self-hosted Java service for team sharing and sync. Apache-2.0.
+- [**Shomer**](https://github.com/Allan-Ngugi-Nganga/shomer) - Local-first Go firewall for coding agents that blocks secret exfiltration, unknown outbound calls and destructive commands, and keeps its audit log in a local SQLite database. Apache-2.0.
 
 ### Communication
 

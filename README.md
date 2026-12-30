@@ -130,6 +130,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Stenografista**](https://github.com/pantafive/stenografista) - macOS call recorder that keeps recordings on the Mac and transcribes them, labels speakers and writes summaries with local models; no account or cloud service.
 - [**BillWrapped 2026**](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/) - Zero-upload browser-local personal finance analyzer that merges WeChat Pay (UTF-8) and Alipay (native GBK decoding) annual CSV statements on-device, deduplicates internal transfers, and renders shareable 9:16 year-in-review cards (MIT).
 - [**YPipe**](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models (Ollama, llama.cpp, vLLM), bundled MCP runtimes, and scoped RAG (`KnowledgePipe Context`). Proprietary (free Community Edition); Apache-2.0 [INT8 ONNX extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor).
+- [**Shiye (Page Memory)**](https://shiye.app/en/) - Open-source (MIT), 100% local-first Chrome extension for saving unread tabs and full-text searching read pages in IndexedDB with zero accounts and zero cloud upload. ([GitHub](https://github.com/bearcatty/page-memory))
 
 ### Design & Creative
 

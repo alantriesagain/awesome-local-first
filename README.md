@@ -198,6 +198,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**myonlinetools.top**](https://myonlinetools.top/) - Privacy-first static hub of 230+ browser-local open-source web apps and developer utilities (SQLite editor, JWT Auditor, PDF/image tools, spreadsheets, regex/cron) running strictly client-side in CSP sandboxes with zero uploads
 - [**BarterScore Engine**](https://github.com/barterscoreengine/barterscore) - Zero-dependency, local-first JavaScript library calculating barter parity for survival goods and human services. Apache-2.0
 - [**Ruvo**](https://github.com/nri99/ruvo) - AI agents and a coding agent that run on your own PC with local llama.cpp models; tasks, files and history stay on your machine, and cloud models are optional and off by default (MIT)
+- [**Relay**](https://github.com/yuzhang-zhong/Relay) - Visual multi-agent workspace with human approval checkpoints and versioned handoffs between tasks; boards and run records stay in browser localStorage or a local app-data folder, with a zero-setup browser demo and a portable Windows app that can connect local Codex CLI or OpenAI, Claude and Gemini keys (MIT)
 
 ### Communication
 

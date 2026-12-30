@@ -141,6 +141,8 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**YPipe**](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models (Ollama, llama.cpp, vLLM), bundled MCP runtimes, and scoped RAG (`KnowledgePipe Context`). Proprietary (free Community Edition); Apache-2.0 [INT8 ONNX extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor).
 - [**Shiye (Page Memory)**](https://shiye.app/en/) - Open-source (MIT), 100% local-first Chrome extension for saving unread tabs and full-text searching read pages in IndexedDB with zero accounts and zero cloud upload. ([GitHub](https://github.com/bearcatty/page-memory))
 - [**YuzuKit**](https://yuzukit.com/) - Free browser toolkit for PDF, image and Korean HWPX files that merges, compresses, redacts, converts and views documents on the device, with no account and no upload. (proprietary, free; ad-supported)
+- [**Outlayr**](https://github.com/tryoutlayr/outlayr) - Local-first expense tracker, budget app, and subscription tracker for iPhone, Android, and web; ledger lives on-device with optional sync, no ads, and 165 currencies. (GPL-3.0)
+
 
 ### Design & Creative
 

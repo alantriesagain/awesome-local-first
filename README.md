@@ -220,6 +220,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**Relay**](https://github.com/yuzhang-zhong/Relay) - Visual multi-agent workspace with human approval checkpoints and versioned handoffs between tasks; boards and run records stay in browser localStorage or a local app-data folder, with a zero-setup browser demo and a portable Windows app that can connect local Codex CLI or OpenAI, Claude and Gemini keys (MIT)
 - [**Sephira**](https://github.com/Allan-Ngugi-Nganga/sephira) - Local-first memory server for coding agents: reads the transcripts Claude Code, Codex CLI, Cursor and seven other tools already write to disk, then serves scoped memory over MCP with a hash-chained audit log. One Go binary, SQLite default. Apache-2.0.
 - [**Agent Garden**](https://github.com/Xelson431/agent-garden) - Local-first pixel-art diorama that visualizes live OpenCode, Claude Code and Codex sessions in a tiny village: read-only adapters, nine 4K maps, a project switcher and synthesized ambient sound (MIT).
+- [**Dawnstack**](https://github.com/ydlixd/Dawnstack) - Local-first desktop workspace for managing multiple local coding-agent CLIs, with sessions stored in local SQLite and an optional self-hosted Java service for team sharing and sync. Apache-2.0.
 
 ### Communication
 

@@ -209,6 +209,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### Games & Tabletop
 
+- [**8th Rank**](https://github.com/Abhiraj-Tulsyan/eighth-rank) - Chess trainer for Windows, macOS, Linux and Android with lessons, puzzles, games against Stockfish and analysis that all work offline with no account; games, puzzles and progress stay in a local database on the device, and optional online games with friends go through an end-to-end encrypted relay (GPL-3.0)
 - [**Bridge Stress Test**](https://antgames.ai/play/bridge-stress-test/) - 3D railway bridge physics puzzle and custom level editor running client-side in WebGL2 across 55 levels, with progress and custom bridges stored locally in the browser and no account required (free, proprietary)
 - [**Daily Japan Tea Map Quiz**](https://www.prefecturestea.com/daily-japan-tea-map-quiz) - Daily Japanese prefecture geography puzzle running client-side across 19 tea-growing regions using distance, compass-bearing, and harvest clues; daily progress and streaks are stored locally in the browser via localStorage with no account or backend required (free, proprietary; CC-BY-4.0 dataset)
 - [**Gnasher's Grimoire**](https://longislanddungeonmaster.com/grimoire) - Dungeon Master's screen for tabletop D&D in a single HTML file that runs offline with no server and no account; bundles the SRD 5.2.1, a combat tracker and a battle map with fog, and imports PDFs, Markdown and Obsidian vaults (free, proprietary)

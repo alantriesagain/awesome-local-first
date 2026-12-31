@@ -302,6 +302,7 @@ Local-first software prioritizes local data storage and processing while enablin
 ### Specialized
 
 - [**Automerge-Repo**](https://github.com/automerge/automerge-repo) - Batteries-included Automerge with networking
+- [**fibrine**](https://github.com/elcoosp/fibrine) - CRDT library for Blood with LWW/MV registers, OR-Set, PN-counter, RGA/Fugue text, undo and Merkle range sync
 - [**SyncedStore**](https://github.com/YousefED/SyncedStore) - Yjs with an easy state-based API
 - [**y-crdt**](https://github.com/y-crdt/y-crdt) - Rust port of Yjs
 - [**y-sweet**](https://github.com/drifting-in-space/y-sweet) - Yjs sync backend as a service

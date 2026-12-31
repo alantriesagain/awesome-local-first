@@ -208,6 +208,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**YYLO**](https://github.com/yylo-dev/yylo) - Local-first, git-native orchestrator for AI coding agents: Kanban, tasks and receipt-backed evidence stored in the repo, typed merges across agent worktrees, no cloud (MIT)
 
 ### Communication
+- [**Alook**](https://alook.ai/discord-alternative) - Open-source (Apache-2.0) local-first team and community chat workspace connecting local AI coding agents (Claude Code, Codex, OpenCode) with human teammates, zero per-seat fees ([GitHub](https://github.com/alookai/alook))
 
 - [**Berty**](https://github.com/berty/berty) - Privacy-first messaging app with offline-first capabilities
 - [**DraftGuard**](https://github.com/deswear/draftguard) - Local-first Chrome and Firefox extension for WhatsApp Web that drafts replies using a local knowledge base, follow-up queue with JSON backup/restore, sample-based style profile, and pre-send IBAN/card/OTP guardrails via local Ollama or BYOK APIs (zero auto-send, zero telemetry; MIT open-core, optional one-time Pro).

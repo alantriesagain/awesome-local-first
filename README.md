@@ -215,6 +215,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### Health & Fitness
 
+- [**Avela Meds**](https://moretea-lab.tech/avela/) - Offline-first medication reminder and family care tracker for iOS, iPadOS, and Apple Watch with refill countdowns, dose logs, and private iCloud sync, with no account or cloud backend (proprietary, freemium)
 - [**Biomarker Tracker**](https://github.com/ai-2070/biomarker-tracker) - Desktop app for tracking blood tests and body measurements over the years. Each person is a folder on your computer, with no account or cloud backend (MIT)
 - [**Bloodboy**](https://github.com/ashugaev/bloodboy-biomarkers-tracker) - Browser app for tracking blood test results and charting biomarker trends. Stores records in IndexedDB, supports local export, and uses a user-supplied OpenAI key for PDF extraction (AGPL-3.0)
 - [**CuidaLocal**](https://github.com/marcosmmjr2023/kit-organizacao-cuidados) - Offline PWA for family care coordination. Appointments, medications, contacts, and notes stay in browser local storage, with no account or backend

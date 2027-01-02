@@ -266,6 +266,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**ToolsKo.com**](https://toolsko.com) - Free browser tools (PDF, image, calculators) that run locally in your browser; files are never uploaded. (proprietary)
 - [**Vardgo EU Pay Transparency Diagnostic**](https://www.vardgo.com/pay-transparency/) - Free browser-local EU Article 9 gender pay gap diagnostic and 5% remediation budget simulator. Payroll CSV files are parsed and calculated in the browser and are not uploaded. (proprietary, free)
 - [**YuzuKit**](https://yuzukit.com/) - Free browser toolkit for PDF, image and Korean HWPX files that merges, compresses, redacts, converts and views documents on the device, with no account and no upload. (proprietary, free; ad-supported)
+- [PurePixel by SoloFlowOS](https://purepixel.soloflowos.com/en/) - Open-source browser-local Web Worker tool that strips AI prompts, ComfyUI workflows, EXIF, and C2PA metadata and rebuilds verified IHDR/IDAT/IEND PNGs offline with zero upload.
 
 ## Frameworks & Platforms
 

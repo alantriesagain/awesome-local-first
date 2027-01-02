@@ -391,6 +391,7 @@ Local-first software prioritizes local data storage and processing while enablin
 - [**redactseal-verify**](https://github.com/Able-rip/redactseal-verify) - Local, read-only CLI that verifies listed sensitive terms were actually removed from a redacted PDF (not just covered), with exit codes and `--json` output; files never leave your machine. (MIT)
 - [**sql.js**](https://github.com/sql-js/sql.js) - SQLite compiled to JavaScript
 - [**takhrij**](https://github.com/codercor/takhrij) - Offline deterministic Rust and WebAssembly citation verifier, SARIF 2.1.0 linter, and read-only MCP server for Quranic verses and classical Arabic hadiths with zero network or LLM calls (MIT)
+- [**UndoScope**](https://github.com/Abhisheklang/UndoScope) - Local file history in Rust with chunk-level dedup, folder rewind, history search, an optional encrypted store and a localhost dashboard (MIT)
 
 ## Educational Resources
 
